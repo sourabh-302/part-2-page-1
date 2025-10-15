@@ -272,7 +272,7 @@ input {
     .menu-links {
         flex-direction: column;
         background-color: #25DAC5;
-        opacity: 90%;
+        
         position: fixed;
         top: 0%;
         right: -100%;
